@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sorry - A Sincere Apology</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Sorry home">
+        <span class="brand-mark">S</span>
+        <span>Sorry</span>
+      </a>
+      <nav class="nav-links" aria-label="Sections">
+        <a href="#letter">Letter</a>
+        <a href="#repair">Repair</a>
+        <a href="#promise">Promise</a>
+      </nav>
+      <a class="header-action" href="#note">Send note</a>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <img class="hero-image" src="assets/hero-apology.png" alt="A quiet table near a rainy window with a folded paper heart and a handwritten note." />
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="eyebrow">For the words I should have handled with more care</p>
+          <h2 id="hero-title">I am sorry Juuuuuu❤️</h2>
+          <p class="hero-copy">
+            Not as a reset button. As a clear beginning: I heard you, I understand
+            why it hurt, and I want to do the work that makes this feel different.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#letter">Read the letter</a>
+            <a class="button secondary" href="#repair">What changes now</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section intro" id="letter" aria-labelledby="letter-title">
+        <div class="section-kicker">The apology</div>
+        <div class="intro-grid">
+          <div>
+            <h2 id="letter-title">A real apology owns the impact, not just the intention.</h2>
+          </div>
+          <article class="letter-panel">
+            <p>
+              I have been replaying what happened, and the part that matters most is
+              not whether I meant to hurt you. It is that I did. I was careless with a
+              moment that deserved patience, and I can see how that made you feel
+              unseen.
+            </p>
+            <p>
+              You should not have had to explain your hurt twice. I am sorry for the
+              pressure that put on you, and for making repair feel like something you
+              had to organize.
+            </p>
+            <p>
+              I cannot undo it, but I can be accountable for what happens next.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section repair-band" id="repair" aria-labelledby="repair-title">
+        <div class="section-kicker">What changes</div>
+        <div class="section-heading">
+          <h2 id="repair-title">No dramatic speech. Just better behavior, repeatedly.</h2>
+          <p>
+            Repair is ordinary on purpose: fewer assumptions, faster ownership, and
+            more room for your experience to be true without debate.
+          </p>
+        </div>
+        <div class="repair-grid">
+          <article class="repair-card">
+            <span class="card-number">01</span>
+            <h3>Listen first</h3>
+            <p>I will slow down before defending myself and ask what you need from the conversation.</p>
+          </article>
+          <article class="repair-card">
+            <span class="card-number">02</span>
+            <h3>Name it clearly</h3>
+            <p>I will say what I did plainly instead of hiding behind vague apologies.</p>
+          </article>
+          <article class="repair-card">
+            <span class="card-number">03</span>
+            <h3>Follow through</h3>
+            <p>I will make repair visible in choices, tone, timing, and consistency.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section promise" id="promise" aria-labelledby="promise-title">
+        <div class="promise-copy">
+          <div class="section-kicker">The promise</div>
+          <h2 id="promise-title">I want trust to become easier to feel around me.</h2>
+          <p>
+            That means showing up with steadier attention. It means being honest
+            before things get messy, careful when words are sharp, and brave enough to
+            repair without needing applause for doing the minimum.
+          </p>
+        </div>
+        <div class="promise-list" aria-label="Promises">
+          <div class="promise-item">
+            <span>Pause</span>
+            <strong>before reacting</strong>
+          </div>
+          <div class="promise-item">
+            <span>Ask</span>
+            <strong>before assuming</strong>
+          </div>
+          <div class="promise-item">
+            <span>Return</span>
+            <strong>when repair is needed</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="section note-section" id="note" aria-labelledby="note-title">
+        <div class="note-shell">
+          <div>
+            <div class="section-kicker">One more thing</div>
+            <h2 id="note-title">A small note, written carefully.</h2>
+            <p>
+              Choose the tone that feels closest to what you need to say. The note
+              below updates instantly, because even a sorry should be specific.
+            </p>
+          </div>
+          <div class="note-builder">
+            <div class="tone-picker" role="group" aria-label="Choose note tone">
+              <button class="tone-button active" type="button" data-tone="gentle">Gentle</button>
+              <button class="tone-button" type="button" data-tone="direct">Direct</button>
+              <button class="tone-button" type="button" data-tone="hopeful">Hopeful</button>
+            </div>
+            <blockquote id="noteText">
+              I am sorry for making you carry the weight of something I should have handled with care.
+            </blockquote>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Made with accountability, patience, and better timing.</p>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
